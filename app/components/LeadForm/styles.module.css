@@ -68,8 +68,7 @@
     flex-direction: column;
 }
 
-.input,
-.select {
+.input {
     width: 100%;
     background-color: rgba(24, 24, 27, 0.4);
     border: none;
@@ -90,50 +89,19 @@
     letter-spacing: 0;
 }
 
-.select {
-    appearance: none;
-    text-overflow: ellipsis;
-    padding-right: 2rem;
-    font-size: 0.75rem;
-    letter-spacing: 0;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23BB0D06' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 0.65rem center;
-    background-size: 1.25rem;
-}
-
-.select {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23BB0D06' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-}
-.select option {
-    background-color: rgb(14, 14, 16);
-    color: white;
-}
-
 .input::placeholder {
     color: rgba(113, 113, 122, 0.5);
     transition: color 0.3s ease;
 }
 
-.input:focus,
-.select:focus {
+.input:focus {
     border-bottom-color: #BB0D06;
     background-color: rgba(187, 13, 6, 0.05);
     padding-left: 1.5rem;
 }
 
-.select:focus {
-    padding-left: 1rem;
-}
-
 .input:focus::placeholder {
     color: rgba(187, 13, 6, 0.4);
-}
-
-.inputRow {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
-    gap: 2rem;
 }
 
 .submitButton {
@@ -208,11 +176,6 @@
         padding: 2.5rem 1.5rem;
     }
     
-    .inputRow {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
     .formHeading {
         font-size: 1.75rem;
     }
@@ -221,15 +184,9 @@
         gap: 1.5rem;
     }
 
-    .input,
-    .select {
+    .input {
         padding: 1rem 0.9rem;
         font-size: 0.8rem;
-    }
-
-    .select {
-        padding-right: 2rem;
-        font-size: 0.75rem;
     }
 
     .submitButton {

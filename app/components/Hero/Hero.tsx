@@ -42,7 +42,7 @@ export default function Hero({ selectedPlan }: { selectedPlan?: PlanSelection })
                 >
                     <div className={styles.textStack}>
                         <span className={styles.badge}>
-                            PHOENIX FITNESS – BUDIGERE CROSS, BENGALURU
+                            NOW AT BUDIGERE CROSS, BENGALURU
                         </span>
 
                         <div className={styles.heading}>
@@ -54,7 +54,7 @@ export default function Hero({ selectedPlan }: { selectedPlan?: PlanSelection })
                         </div>
 
                         <p className={styles.description}>
-                            BENGALURU&apos;S HIGHEST-ENERGY FITNESS TEMPLE. STEAM ROOMS, EXPERT BCA, AND UNYIELDING RESULTS.
+                            BUDIGERE CROSS&apos;S HIGHEST-ENERGY FITNESS TEMPLE. STEAM ROOMS, EXPERT BCA, AND UNYIELDING RESULTS.
                         </p>
 
                     </div>

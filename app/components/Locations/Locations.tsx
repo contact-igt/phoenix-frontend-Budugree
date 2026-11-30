@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { MapPin, Ruler, ExternalLink } from 'lucide-react';
+import { MapPin, Ruler, ExternalLink, Play } from 'lucide-react';
 import SectionHeading from '../SectionHeading/SectionHeading';
 import { BRANCHES, BUDIGERE_BRANCH } from '@/app/data/constants';
 import styles from './styles.module.css';
@@ -35,6 +35,9 @@ export default function Locations() {
                             <h4 className={styles.title}>{branch.name}</h4>
                             <p className={styles.address}>{branch.address}</p>
                             <div className={styles.ctaGroup}>
+                                <a href="https://offers.phoenix-fitness.co/" className={styles.cta}>
+                                    View Pricing <Play size={16} className={styles.playIcon} />
+                                </a>
                                 <a
                                     href={branch.mapsUrl}
                                     target="_blank"
