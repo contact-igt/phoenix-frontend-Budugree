@@ -33,7 +33,7 @@ export interface Transformation {
 export const BRANCHES: Branch[] = [
   {
     id: 'budegere',
-    name: 'Budegere Cross',
+    name: 'Budigere Cross',
     size: '6,500 sq.ft',
     address: 'ISIRI HUB, First Floor, Near Coldman, Bommenahalli Village, Bengaluru 560049',
     mapsUrl: 'https://www.google.com/maps/place/Phoenix+Fitness+-+Budigere+Cross/@13.0670918,77.7409881,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae1bd3db04208b:0x9481f62067a1f95e!8m2!3d13.0670918!4d77.743563!16s%2Fg%2F11yf8mpp20?entry=ttu&g_ep=EgoyMDI2MDQwNi4wIKXMDSoASAFQAw%3D%3D',
@@ -113,6 +113,8 @@ export const BRANCHES: Branch[] = [
   }
 ];
 
+export const BUDIGERE_BRANCH = BRANCHES.find(branch => branch.id === 'budegere')!;
+
 export const GALLERY_IMAGES: GalleryImage[] = [
   { id: 1, category: 'Strength', url: '/assets/img13.jpg', title: 'Free Weights Zone' },
   { id: 2, category: 'Cardio', url: '/assets/img18.jpg', title: 'Treadmill Row' },
@@ -124,7 +126,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
   { id: 8, category: 'Community', url: '/assets/img5.jpg', title: 'Training Pride' },
   { id: 9, category: 'Strength', url: '/assets/img21.jpg', title: 'Muscle Build' },
   { id: 10, category: 'Community', url: '/assets/img23.jpg', title: 'Clients' },
-  { id: 11, category: 'recovery', url: '/assets/img2.jpg', title: 'Pose structure' },
+  { id: 11, category: 'Recovery', url: '/assets/img2.jpg', title: 'Pose structure' },
 ];
 
 export const TRANSFORMATIONS: Transformation[] = [

@@ -6,7 +6,7 @@ import { Phone } from 'lucide-react';
 import Button from '../Button/Button';
 import styles from './styles.module.css';
 
-export default function Navigation() {
+export default function Navigation({ standalone = false }: { standalone?: boolean }) {
     const [scrolled, setScrolled] = useState(false);
 
     useEffect(() => {
@@ -30,7 +30,7 @@ export default function Navigation() {
                 </div>
                 <div className={styles.links}>
                     {['benefits', 'pricing', 'gallery', 'locations', 'transformations'].map(item => (
-                        <a key={item} href={`#${item}`} className={styles.link}>
+                        <a key={item} href={`${standalone ? '/' : ''}#${item}`} className={styles.link}>
                             {item}
                         </a>
                     ))}

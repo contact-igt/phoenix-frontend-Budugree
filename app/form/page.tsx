@@ -9,7 +9,7 @@ import { motion } from 'framer-motion';
 export default function FormPage() {
     return (
         <div className="min-h-screen bg-zinc-950 text-white font-['Inter']">
-            <Navigation />
+            <Navigation standalone />
             
             <main className="relative min-h-screen overflow-hidden px-4 pb-16 pt-28 sm:px-6 sm:pb-20 sm:pt-32">
                 {/* Background similar to Hero */}
@@ -22,7 +22,7 @@ export default function FormPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/80 to-transparent" />
                 </div>
 
-                <div className="relative z-10 max-w-4xl mx-auto">
+                <div id="hero-form" className="relative z-10 max-w-4xl mx-auto">
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}

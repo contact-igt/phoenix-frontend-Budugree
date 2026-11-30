@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import { Instagram, Facebook, Youtube, Mail, Phone } from 'lucide-react';
+import { BUDIGERE_BRANCH } from '@/app/data/constants';
 import Button from '../Button/Button';
 import styles from './styles.module.css';
 
@@ -45,17 +46,17 @@ export default function Footer() {
                     <div className={styles.linksSection}>
                         <h5 className={styles.sectionTitle}>Navigation</h5>
                         <ul className={styles.linksList}>
-                            <li><a href="#locations" className={styles.link}>Our Branches</a></li>
-                            <li><a href="#pricing" className={styles.link}>2025 Offers</a></li>
-                            <li><a href="#transformations" className={styles.link}>Member Success</a></li>
+                            <li><a href="/#locations" className={styles.link}>Other Branches</a></li>
+                            <li><a href="/#pricing" className={styles.link}>Membership Plans</a></li>
+                            <li><a href="/#transformations" className={styles.link}>Member Success</a></li>
                         </ul>
                     </div>
                     <div className={styles.contactSection}>
                         <h5 className={styles.sectionTitle}>Support</h5>
                         <ul className={styles.contactList}>
                             <li className={styles.contactItem}>
-                                <a href="#locations" className={styles.link} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.75rem' }}>
-                                    LOCATIONS
+                                <a href={BUDIGERE_BRANCH.mapsUrl} target="_blank" rel="noopener noreferrer" className={styles.link} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.75rem' }}>
+                                    BUDIGERE CROSS LOCATION
                                 </a>
                             </li>
                             <li className={styles.contactItem}>

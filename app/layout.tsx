@@ -15,8 +15,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Phoenix Fitness - Rise From The Ashes",
-  description: "Bengaluru's highest-energy fitness temple. 5 locations across Bengaluru with steam rooms, expert BCA, and unyielding results.",
+  title: "Phoenix Fitness Budigere Cross | Gym & Personal Training in Bengaluru",
+  description: "Explore gym memberships and personal training at Phoenix Fitness in Budigere Cross, Bengaluru. Enquire about a one-day free trial without commitment.",
 };
 
 export default function RootLayout({

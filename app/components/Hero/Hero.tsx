@@ -4,6 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Wind, ShowerHead, TrendingUp, Users, Dumbbell, Zap, ShieldCheck, CheckCircle } from 'lucide-react';
 import styles from './styles.module.css';
+import type { PlanSelection } from '@/app/data/leads';
 import LeadForm from '../LeadForm/LeadForm';
 
 const AMENITIES = [
@@ -17,7 +18,7 @@ const AMENITIES = [
     { icon: CheckCircle, label: 'Tailor-made Plans' },
 ];
 
-export default function Hero() {
+export default function Hero({ selectedPlan }: { selectedPlan?: PlanSelection }) {
     // Duplicate array to create seamless infinite scroll
     const ticker = [...AMENITIES, ...AMENITIES];
 
@@ -41,7 +42,7 @@ export default function Hero() {
                 >
                     <div className={styles.textStack}>
                         <span className={styles.badge}>
-                            Now at 5 Locations Across Bengaluru
+                            PHOENIX FITNESS – BUDIGERE CROSS, BENGALURU
                         </span>
 
                         <div className={styles.heading}>
@@ -81,7 +82,7 @@ export default function Hero() {
                     className={styles.formWrapper}
                     id="hero-form"
                 >
-                    <LeadForm />
+                    <LeadForm selectedPlan={selectedPlan} />
                 </motion.div>
             </div>
         </section>
