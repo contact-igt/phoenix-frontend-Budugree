@@ -83,6 +83,21 @@ function LeadFormInner({
 
                 <div className={styles.inputGroup}>
                     <input
+                        {...register("email")}
+                        type="email"
+                        placeholder="EMAIL"
+                        aria-label="Email"
+                        autoComplete="email"
+                        className={styles.input}
+                        disabled={isSubmitting}
+                    />
+                    {errors.email && (
+                        <p className={styles.errorText}>{errors.email.message}</p>
+                    )}
+                </div>
+
+                <div className={styles.inputGroup}>
+                    <input
                         {...register("phone")}
                         type="tel"
                         placeholder="PHONE NUMBER"

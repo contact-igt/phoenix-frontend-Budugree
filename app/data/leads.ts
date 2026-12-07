@@ -17,6 +17,7 @@ export const leadSchema = z.strictObject({
         .min(2, 'Name must be at least 2 characters.')
         .max(100, 'Name must be 100 characters or fewer.')
         .regex(/^[^\u0000-\u001f\u007f]+$/u, 'Enter a valid name.'),
+    email: z.string().trim().email("Enter a valid email address.").max(254),
     phone: z.string().trim().max(32).transform((value, ctx) => {
         const mobile = value.replace(/[ ()-]/g, '').match(/^(?:\+?91)?([0-9]{10})$/);
         if (!mobile) {
